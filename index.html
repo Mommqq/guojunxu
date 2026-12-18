@@ -3,127 +3,348 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Academic homepage of Guojun Xu, Ph.D. student at Wuhan University of Technology, working on learned image compression and generative reconstruction.">
+  <meta name="description" content="Academic homepage of Guojun Xu, Ph.D. student at the School of Artificial Intelligence, Wuhan University of Technology. Research on learned distributed image compression, rate-distortion-perception theory, and generative visual coding.">
+  <meta name="author" content="Guojun Xu">
   <title>Guojun Xu | Academic Homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="nav-wrap">
-      <a class="wordmark" href="#top">Guojun Xu <span>许国骏</span></a>
-      <nav aria-label="Primary navigation">
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a class="site-brand" href="#top">
+        <span class="brand-en">Guojun Xu</span>
+        <span class="brand-zh">许国骏</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
         <a href="#about" data-en="About" data-zh="简介">About</a>
-        <a href="#research" data-en="Research" data-zh="研究">Research</a>
         <a href="#publications" data-en="Publications" data-zh="论文">Publications</a>
+        <a href="#research" data-en="Research" data-zh="研究">Research</a>
         <a href="#projects" data-en="Projects" data-zh="项目">Projects</a>
-        <a href="#honors" data-en="Honors" data-zh="荣誉">Honors</a>
+        <a href="#education" data-en="Education" data-zh="经历">Education</a>
       </nav>
-      <button class="language-switch" type="button" aria-label="Switch language"><span class="active">EN</span><span>中文</span></button>
+      <button class="lang-toggle" type="button" aria-label="Switch language">
+        <span class="active">EN</span><span>中文</span>
+      </button>
     </div>
   </header>
 
-  <div class="page-shell" id="top">
-    <aside class="profile">
-      <img class="portrait" src="assets/guojun-xu.jpg" alt="Portrait of Guojun Xu" width="520" height="620">
-      <div class="profile-copy">
-        <h1>Guojun Xu <small>许国骏</small></h1>
-        <p class="role" data-en="Ph.D. Student in Computer Science and Technology" data-zh="计算机科学与技术专业博士研究生">Ph.D. Student in Computer Science and Technology</p>
-        <p class="institution" data-en="Wuhan University of Technology · Wuhan, China" data-zh="武汉理工大学 · 中国武汉">Wuhan University of Technology · Wuhan, China</p>
-      </div>
-      <dl class="profile-facts">
-        <div><dt data-en="Advisor" data-zh="导师">Advisor</dt><dd><a href="https://junwzhou.github.io/" target="_blank" rel="noreferrer">Prof. Junwei Zhou ↗</a></dd></div>
-        <div><dt data-en="Email" data-zh="邮箱">Email</dt><dd><a href="mailto:guojunxu@whut.edu.cn">guojunxu@whut.edu.cn</a></dd></div>
-        <div><dt data-en="Focus" data-zh="方向">Focus</dt><dd data-en="Distributed image compression · Multimodal fusion" data-zh="分布式图像压缩 · 多模态融合">Distributed image compression · Multimodal fusion</dd></div>
-      </dl>
-      <div class="profile-actions">
-        <div><a href="https://orcid.org/0009-0003-0165-1809" target="_blank" rel="me noreferrer">ORCID</a><a href="https://github.com/Mommqq" target="_blank" rel="me noreferrer">GitHub</a></div>
-      </div>
-    </aside>
-
-    <main id="main" class="content">
-      <section class="intro" id="about">
-        <div class="section-heading"><span>01</span><h2 data-en="About" data-zh="个人简介">About</h2></div>
-        <div class="prose">
-          <p data-en="I am a direct-entry Ph.D. student at Wuhan University of Technology, advised by Prof. Junwei Zhou. My research focuses on distributed image compression, multimodal fusion, large-model-based image compression, and the perception–distortion trade-off." data-zh="我是武汉理工大学计算机科学与技术专业直博生，导师为周俊伟教授，研究方向为分布式图像压缩、多模态融合、基于大模型的图像压缩和感知–失真权衡理论。">I am a direct-entry Ph.D. student at Wuhan University of Technology, advised by Prof. Junwei Zhou. My research focuses on distributed image compression, multimodal fusion, large-model-based image compression, and the perception–distortion trade-off.</p>
+  <main id="main" class="container">
+    <!-- Hero / Academic Profile -->
+    <section class="hero" id="about" aria-label="Biography">
+      <div class="hero-main">
+        <div class="hero-title-group">
+          <h1>Guojun Xu <span class="name-zh">许国骏</span></h1>
+          <p class="hero-role" data-en="Ph.D. Student in Computer Science and Technology" data-zh="计算机科学与技术专业博士研究生（直博）">Ph.D. Student in Computer Science and Technology</p>
+          <p class="hero-affil">
+            <span data-en="School of Artificial Intelligence, Wuhan University of Technology · Wuhan, China" data-zh="武汉理工大学 人工智能学院 · 中国武汉">School of Artificial Intelligence, Wuhan University of Technology · Wuhan, China</span>
+          </p>
         </div>
-      </section>
 
-      <section id="research">
-        <div class="section-heading"><span>02</span><h2 data-en="Research Interests" data-zh="研究方向">Research Interests</h2></div>
-        <div class="interest-list">
-          <article><b>01</b><div><h3 data-en="Distributed Image Compression" data-zh="分布式图像压缩">Distributed Image Compression</h3></div></article>
-          <article><b>02</b><div><h3 data-en="Multimodal Fusion" data-zh="多模态融合">Multimodal Fusion</h3></div></article>
-          <article><b>03</b><div><h3 data-en="Large-Model-based Image Compression" data-zh="基于大模型的图像压缩">Large-Model-based Image Compression</h3></div></article>
-          <article><b>04</b><div><h3 data-en="Perception–Distortion Trade-off Theory" data-zh="感知–失真权衡理论">Perception–Distortion Trade-off Theory</h3></div></article>
+        <div class="bio">
+          <p>
+            <span data-en="I am a direct-entry Ph.D. student at the School of Artificial Intelligence, Wuhan University of Technology (2024–Present), advised by " data-zh="我是武汉理工大学人工智能学院计算机科学与技术专业直博生（2024年至今），导师为">I am a direct-entry Ph.D. student at the School of Artificial Intelligence, Wuhan University of Technology (2024–Present), advised by </span><a href="https://junwzhou.github.io/" target="_blank" rel="noreferrer" data-en="Prof. Junwei Zhou" data-zh="周俊伟教授">Prof. Junwei Zhou</a><span data-en=". Previously, I received my B.S. degree in Information and Computing Science from Wuhan University of Technology in 2024." data-zh="。此前于 2024 年获得武汉理工大学信息与计算科学专业学士学位。">. Previously, I received my B.S. degree in Information and Computing Science from Wuhan University of Technology in 2024.</span>
+          </p>
+          <p data-en="My research centers on learned distributed image compression, rate–distortion–perception theory, and generative visual reconstruction at extremely low bitrates. Rather than treating every image in isolation, I study how decoder-side contextual priors can enable bandwidth-efficient, high-fidelity visual storage and communication. Currently, I am working on Unified Distributed Cloud Image Compression (UDCIC) to bring distributed coding into open-world cloud storage scenarios. I warmly welcome discussions and collaborations with peers and senior researchers." data-zh="我的研究聚焦于极低码率下的可学习分布式图像压缩、率–失真–感知理论与生成式视觉重建，探索如何利用解码端上下文先验实现低带宽、高保真的视觉存储与传输。目前我正在推进面向开放世界云存储场景的统一分布式云端图像压缩（UDCIC）研究，非常欢迎感兴趣的同行与前辈交流探讨、开展合作。">My research centers on learned distributed image compression, rate–distortion–perception theory, and generative visual reconstruction at extremely low bitrates. Rather than treating every image in isolation, I study how decoder-side contextual priors can enable bandwidth-efficient, high-fidelity visual storage and communication. Currently, I am working on Unified Distributed Cloud Image Compression (UDCIC) to bring distributed coding into open-world cloud storage scenarios. I warmly welcome discussions and collaborations with peers and senior researchers.</p>
         </div>
-      </section>
 
-      <section id="publications">
-        <div class="section-heading"><span>03</span><h2 data-en="Selected Publications" data-zh="代表性论文">Selected Publications</h2></div>
-        <article class="publication">
-          <div class="pub-index">01</div>
-          <div class="pub-body">
-            <div class="pub-meta"><span>CVPR 2026</span><span>33662–33671</span></div>
-            <h3>Distributed Image Compression with Multimodal Side Information at Extremely Low Bitrates</h3>
-            <p><strong>Guojun Xu</strong>, Mingyang Zhang, Jianwen Xiang, Cheng Tan, Yanchao Yang, Junwei Zhou</p>
-            <div class="pub-links"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Distributed_Image_Compression_with_Multimodal_Side_Information_at_Extremely_Low_CVPR_2026_paper.html" target="_blank" rel="noreferrer">CVF Paper ↗</a><a href="https://arxiv.org/abs/2605.22061" target="_blank" rel="noreferrer">arXiv ↗</a><a href="https://github.com/Mommqq/MDIC" target="_blank" rel="noreferrer">Code ↗</a></div>
-          </div>
-        </article>
-        <article class="publication">
-          <div class="pub-index">02</div>
-          <div class="pub-body">
-            <div class="pub-meta"><span>IEEE TMM · 2026</span><span>Early Access</span></div>
-            <h3>CODIC: Distributed Image Compression with Distortion–Perception Co-Optimization</h3>
-            <p><strong>Guojun Xu</strong>, Cheng Tan, Jianwen Xiang, Junwei Zhou</p>
-            <div class="pub-links"><a href="https://doi.org/10.1109/TMM.2026.3718254" target="_blank" rel="noreferrer">Publisher / DOI ↗</a><a href="https://github.com/Mommqq/CODIC" target="_blank" rel="noreferrer">Code ↗</a></div>
-          </div>
-        </article>
-        <article class="publication">
-          <div class="pub-index">03</div>
-          <div class="pub-body">
-            <div class="pub-meta"><span>DCC 2027</span><span>Accepted</span></div>
-            <h3>Perceptual Distributed Image Compression via Controlled Stochastic Reconstruction</h3>
-            <p><strong>Guojun Xu</strong>, Jianwen Xiang, Yaning Xie, Yanchao Yang, Junwei Zhou</p>
-            <div class="pub-links"><a href="https://github.com/Mommqq/SPDIC" target="_blank" rel="noreferrer">Code ↗</a></div>
-          </div>
-        </article>
-        <article class="publication">
-          <div class="pub-index">04</div>
-          <div class="pub-body">
-            <div class="pub-meta"><span>ICLR 2027</span><span>Accepted</span></div>
-            <h3>Conditional Residual Decomposition for Distributed Image Compression</h3>
-            <p><strong>Guojun Xu</strong>, Yaning Xie, Mingyang Zhang, TangZhi Teng, Jianwen Xiang, Yanchao Yang, Junwei Zhou</p>
-          </div>
-        </article>
-      </section>
-
-      <section id="projects">
-        <div class="section-heading"><span>04</span><h2 data-en="Projects" data-zh="项目">Projects</h2></div>
-        <div class="projects-grid">
-          <article class="project-card"><time>2026</time><div><h3 data-en="Selected Participant, CAST Special Talent Cultivation Project for PhD Students" data-zh="入选中国科协青年科技人才培育工程博士生专项计划">Selected Participant, CAST Special Talent Cultivation Project for PhD Students</h3><p data-en="Cultivating Society: China Society of Image and Graphics (CSIG)" data-zh="培育学会：中国图象图形学学会（CSIG）">Cultivating Society: China Society of Image and Graphics (CSIG)</p></div></article>
-          <article class="project-card"><time>2025</time><div><h3 data-en="Graduate Student Free Exploration Project, WHUT Independent Innovation Research Fund" data-zh="武汉理工大学自主创新研究基金研究生自由探索项目">Graduate Student Free Exploration Project, WHUT Independent Innovation Research Fund</h3><p>Wuhan University of Technology</p></div></article>
+        <div class="profile-links" aria-label="Academic links">
+          <a class="icon-link" href="mailto:guojunxu@whut.edu.cn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm0 0 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>guojunxu@whut.edu.cn</span>
+          </a>
+          <a class="icon-link" href="https://github.com/Mommqq" target="_blank" rel="me noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.94c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2z" fill="currentColor"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a class="icon-link" href="https://orcid.org/0009-0003-0165-1809" target="_blank" rel="me noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 16V10M8.5 7.5h.01M11.8 16v-6h2.3a3 3 0 0 1 0 6h-2.3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>ORCID</span>
+          </a>
+          <a class="icon-link" href="https://junwzhou.github.io/" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5zm-6 7.5V16c0 1.66 2.69 3 6 3s6-1.34 6-3v-5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-en="Advisor: Prof. Junwei Zhou" data-zh="导师：周俊伟教授">Advisor: Prof. Junwei Zhou</span>
+          </a>
         </div>
-      </section>
-
-      <div class="lower-grid">
-        <section id="honors">
-          <div class="section-heading"><span>05</span><h2 data-en="Honors" data-zh="荣誉与奖学金">Honors</h2></div>
-          <div class="honor"><time>2026</time><div><h3 data-en="First-class Academic Scholarship" data-zh="博士研究生一等学业奖学金">First-class Academic Scholarship</h3><p>Wuhan University of Technology</p></div></div>
-          <div class="honor"><time>2025</time><div><h3 data-en="Second-class Academic Scholarship" data-zh="博士研究生二等学业奖学金">Second-class Academic Scholarship</h3><p>Wuhan University of Technology</p></div></div>
-          <div class="honor"><time>2024</time><div><h3 data-en="First-class Academic Scholarship" data-zh="博士研究生一等学业奖学金">First-class Academic Scholarship</h3><p>Wuhan University of Technology</p></div></div>
-        </section>
-
-        <section id="education">
-          <div class="section-heading"><span>06</span><h2 data-en="Education" data-zh="教育经历">Education</h2></div>
-          <div class="education-item"><time>2024–Present</time><h3 data-en="Direct-entry Ph.D. in Computer Science and Technology" data-zh="计算机科学与技术专业直博生">Direct-entry Ph.D. in Computer Science and Technology</h3><p>Wuhan University of Technology</p><p><span data-en="Advisor" data-zh="导师">Advisor</span>: <a href="https://junwzhou.github.io/" target="_blank" rel="noreferrer">Prof. Junwei Zhou ↗</a></p></div>
-          <div class="education-item"><time>2020–2024</time><h3 data-en="B.S. in Information and Computing Science" data-zh="信息与计算科学学士">B.S. in Information and Computing Science</h3><p>Wuhan University of Technology</p></div>
-        </section>
       </div>
-    </main>
-  </div>
 
-  <footer><span>© 2026 Guojun Xu</span><span>guojunxu@whut.edu.cn</span></footer>
+      <figure class="hero-photo">
+        <img src="assets/guojun-xu.jpg" alt="Portrait of Guojun Xu" width="440" height="530">
+      </figure>
+    </section>
+
+    <!-- Selected Publications -->
+    <section class="section" id="publications">
+      <div class="section-header pub-header">
+        <div class="section-title-row">
+          <h2 data-en="Selected Publications" data-zh="代表性论文">Selected Publications</h2>
+          <span class="section-note" data-en="* Corresponding author" data-zh="* 通讯作者">* Corresponding author</span>
+        </div>
+        <div class="pub-filters" role="group" aria-label="Filter publications by venue type">
+          <button class="filter-btn active" type="button" data-filter="all" data-en="All (4)" data-zh="全部 (4)">All (4)</button>
+          <button class="filter-btn" type="button" data-filter="conference" data-en="Conferences (3)" data-zh="国际会议 (3)">Conferences (3)</button>
+          <button class="filter-btn" type="button" data-filter="journal" data-en="Journals (1)" data-zh="期刊论文 (1)">Journals (1)</button>
+        </div>
+      </div>
+
+      <div class="pub-list">
+        <!-- ICLR 2027 -->
+        <article class="pub-item" data-type="conference">
+          <div class="pub-venue-col">
+            <span class="venue-badge conf">ICLR 2027</span>
+            <span class="venue-sub" data-en="Accepted" data-zh="已录用">Accepted</span>
+          </div>
+          <div class="pub-content">
+            <h3 class="pub-title">Conditional Residual Decomposition for Distributed Image Compression</h3>
+            <p class="pub-authors"><strong>Guojun Xu</strong>, Yaning Xie, Mingyang Zhang, TangZhi Teng, Jianwen Xiang, Yanchao Yang, Junwei Zhou<sup>*</sup></p>
+            <p class="pub-venue-full"><em>International Conference on Learning Representations (ICLR)</em>, 2027.</p>
+            <p class="pub-tldr" data-en="Separates predictable structure from remaining uncertainty via orthogonal conditional residual decomposition for controllable stochastic reconstruction." data-zh="通过正交条件残差分解分离可预测结构与剩余不确定性，实现可控随机重建。">Separates predictable structure from remaining uncertainty via orthogonal conditional residual decomposition for controllable stochastic reconstruction.</p>
+            <div class="pub-actions">
+              <a class="pub-btn" href="https://openreview.net/forum?id=uC7jTkyBnD" target="_blank" rel="noreferrer">OpenReview</a>
+              <button class="pub-btn bib-toggle" type="button" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bib-panel" hidden>
+              <div class="bib-bar">
+                <span>BibTeX</span>
+                <button class="bib-copy" type="button" data-en="Copy" data-zh="复制">Copy</button>
+              </div>
+              <pre><code>@inproceedings{xu2027crdic,
+  title     = {Conditional Residual Decomposition for Distributed Image Compression},
+  author    = {Xu, Guojun and Xie, Yaning and Zhang, Mingyang and Teng, TangZhi and Xiang, Jianwen and Yang, Yanchao and Zhou, Junwei},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
+}</code></pre>
+            </div>
+          </div>
+        </article>
+
+        <!-- DCC 2027 -->
+        <article class="pub-item" data-type="conference">
+          <div class="pub-venue-col">
+            <span class="venue-badge conf">DCC 2027</span>
+            <span class="venue-sub" data-en="Accepted" data-zh="已录用">Accepted</span>
+          </div>
+          <div class="pub-content">
+            <h3 class="pub-title">Perceptual Distributed Image Compression via Controlled Stochastic Reconstruction</h3>
+            <p class="pub-authors"><strong>Guojun Xu</strong>, Jianwen Xiang, Yaning Xie, Yanchao Yang, Junwei Zhou<sup>*</sup></p>
+            <p class="pub-venue-full"><em>Data Compression Conference (DCC)</em>, 2027.</p>
+            <p class="pub-tldr" data-en="Derives a local Gaussian perception–distortion analysis linking reconstruction scale and source correlation to regulate stochastic refinement." data-zh="推导局部高斯感知–失真理论分析，揭示重建尺度与信源相关性对随机细化失真代价的影响。">Derives a local Gaussian perception–distortion analysis linking reconstruction scale and source correlation to regulate stochastic refinement.</p>
+            <div class="pub-actions">
+              <a class="pub-btn" href="https://github.com/Mommqq/SPDIC" target="_blank" rel="noreferrer">Code</a>
+              <button class="pub-btn bib-toggle" type="button" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bib-panel" hidden>
+              <div class="bib-bar">
+                <span>BibTeX</span>
+                <button class="bib-copy" type="button" data-en="Copy" data-zh="复制">Copy</button>
+              </div>
+              <pre><code>@inproceedings{xu2027spdic,
+  title     = {Perceptual Distributed Image Compression via Controlled Stochastic Reconstruction},
+  author    = {Xu, Guojun and Xiang, Jianwen and Xie, Yaning and Yang, Yanchao and Zhou, Junwei},
+  booktitle = {Data Compression Conference (DCC)},
+  year      = {2027}
+}</code></pre>
+            </div>
+          </div>
+        </article>
+
+        <!-- IEEE TMM 2026 -->
+        <article class="pub-item" data-type="journal">
+          <div class="pub-venue-col">
+            <span class="venue-badge jour">IEEE TMM</span>
+            <span class="venue-sub">2026</span>
+          </div>
+          <div class="pub-content">
+            <h3 class="pub-title">CODIC: Distributed Image Compression with Distortion–Perception Co-Optimization</h3>
+            <p class="pub-authors"><strong>Guojun Xu</strong>, Cheng Tan, Jianwen Xiang, Junwei Zhou<sup>*</sup></p>
+            <p class="pub-venue-full"><em>IEEE Transactions on Multimedia (TMM)</em>, pp. 1–12, 2026 (Early Access).</p>
+            <p class="pub-tldr" data-en="Coordinates pixel fidelity and perceptual realism using dual distortion and diffusion branches coupled with adaptive regional fusion." data-zh="通过失真分支与扩散分支协同及自适应区域融合机制，平衡极低码率下的像素保真度与感知真实性。">Coordinates pixel fidelity and perceptual realism using dual distortion and diffusion branches coupled with adaptive regional fusion.</p>
+            <div class="pub-actions">
+              <a class="pub-btn" href="https://doi.org/10.1109/TMM.2026.3718254" target="_blank" rel="noreferrer">DOI</a>
+              <a class="pub-btn" href="https://github.com/Mommqq/CODIC" target="_blank" rel="noreferrer">Code</a>
+              <button class="pub-btn bib-toggle" type="button" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bib-panel" hidden>
+              <div class="bib-bar">
+                <span>BibTeX</span>
+                <button class="bib-copy" type="button" data-en="Copy" data-zh="复制">Copy</button>
+              </div>
+              <pre><code>@article{xu2026codic,
+  title   = {{CODIC}: Distributed Image Compression with Distortion--Perception Co-Optimization},
+  author  = {Xu, Guojun and Tan, Cheng and Xiang, Jianwen and Zhou, Junwei},
+  journal = {IEEE Transactions on Multimedia},
+  pages   = {1--12},
+  year    = {2026},
+  doi     = {10.1109/TMM.2026.3718254}
+}</code></pre>
+            </div>
+          </div>
+        </article>
+
+        <!-- CVPR 2026 -->
+        <article class="pub-item" data-type="conference">
+          <div class="pub-venue-col">
+            <span class="venue-badge conf">CVPR 2026</span>
+            <span class="venue-sub">pp. 33662–33671</span>
+          </div>
+          <div class="pub-content">
+            <h3 class="pub-title">Distributed Image Compression with Multimodal Side Information at Extremely Low Bitrates</h3>
+            <p class="pub-authors"><strong>Guojun Xu</strong>, Mingyang Zhang, Jianwen Xiang, Cheng Tan, Yanchao Yang, Junwei Zhou<sup>*</sup></p>
+            <p class="pub-venue-full"><em>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</em>, pp. 33662–33671, 2026.</p>
+            <p class="pub-tldr" data-en="Introduces multimodal side information and semantic object masks into diffusion-based distributed decoding to preserve fine structures at extremely low bitrates." data-zh="将多模态旁信息与语义目标掩码引入扩散分布式解码器，在极低码率下显著提升精细结构重建质量。">Introduces multimodal side information and semantic object masks into diffusion-based distributed decoding to preserve fine structures at extremely low bitrates.</p>
+            <div class="pub-actions">
+              <a class="pub-btn" href="https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Distributed_Image_Compression_with_Multimodal_Side_Information_at_Extremely_Low_CVPR_2026_paper.html" target="_blank" rel="noreferrer">Paper</a>
+              <a class="pub-btn" href="https://arxiv.org/abs/2605.22061" target="_blank" rel="noreferrer">arXiv</a>
+              <a class="pub-btn" href="https://github.com/Mommqq/MDIC" target="_blank" rel="noreferrer">Code</a>
+              <button class="pub-btn bib-toggle" type="button" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bib-panel" hidden>
+              <div class="bib-bar">
+                <span>BibTeX</span>
+                <button class="bib-copy" type="button" data-en="Copy" data-zh="复制">Copy</button>
+              </div>
+              <pre><code>@inproceedings{xu2026mdic,
+  title     = {Distributed Image Compression with Multimodal Side Information at Extremely Low Bitrates},
+  author    = {Xu, Guojun and Zhang, Mingyang and Xiang, Jianwen and Tan, Cheng and Yang, Yanchao and Zhou, Junwei},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages     = {33662--33671},
+  year      = {2026}
+}</code></pre>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Research Interests & Current Focus -->
+    <section class="section" id="research">
+      <div class="section-header">
+        <h2 data-en="Research Interests" data-zh="研究方向">Research Interests</h2>
+      </div>
+      <div class="research-grid">
+        <article class="research-card">
+          <h3 data-en="Distributed Image Compression" data-zh="分布式图像压缩">Distributed Image Compression</h3>
+          <p data-en="Studying how images can be compressed independently at the edge while exploiting correlated references available at the decoder to lower transmission bandwidth and storage costs." data-zh="研究如何在端侧独立编码的前提下，充分利用解码端相关参考图像来降低上行带宽与长期存储开销。">Studying how images can be compressed independently at the edge while exploiting correlated references available at the decoder to lower transmission bandwidth and storage costs.</p>
+        </article>
+        <article class="research-card">
+          <h3 data-en="Rate–Distortion–Perception Theory" data-zh="率–失真–感知理论">Rate–Distortion–Perception Theory</h3>
+          <p data-en="Investigating the fundamental trade-off between pixel fidelity and perceptual realism under side information to guide controllable and trustworthy reconstruction." data-zh="探索旁信息条件下的像素保真度与感知真实性权衡边界，为可控且可信的视觉重建提供理论指导。">Investigating the fundamental trade-off between pixel fidelity and perceptual realism under side information to guide controllable and trustworthy reconstruction.</p>
+        </article>
+        <article class="research-card">
+          <h3 data-en="Generative Visual Coding" data-zh="生成式视觉编码">Generative Visual Coding</h3>
+          <p data-en="Leveraging modern generative priors to recover realistic visual details at extremely low bitrates without sacrificing semantic faithfulness to the source content." data-zh="借助现代生成式先验在极低码率下恢复自然逼真的视觉细节，同时保持与原始图像内容的高度语义一致。">Leveraging modern generative priors to recover realistic visual details at extremely low bitrates without sacrificing semantic faithfulness to the source content.</p>
+        </article>
+        <article class="research-card">
+          <h3 data-en="Multimodal Side Information Fusion" data-zh="多模态旁信息融合">Multimodal Side Information Fusion</h3>
+          <p data-en="Combining visual references and semantic cues to guide low-rate reconstruction while safeguarding robustness when auxiliary information is incomplete or mismatched." data-zh="融合视觉参考与语义线索引导低码率重建，并在辅助信息缺失或错配时保持重建结果的稳健可靠。">Combining visual references and semantic cues to guide low-rate reconstruction while safeguarding robustness when auxiliary information is incomplete or mismatched.</p>
+        </article>
+      </div>
+
+      <div class="current-focus">
+        <div class="focus-label" data-en="Current Research Focus" data-zh="当前在研方向">Current Research Focus</div>
+        <h3 data-en="Unified Distributed Cloud Image Compression (UDCIC) for Open-World Visual Storage" data-zh="面向开放世界视觉存储的统一分布式云端图像压缩（UDCIC）">Unified Distributed Cloud Image Compression (UDCIC) for Open-World Visual Storage</h3>
+      </div>
+    </section>
+
+    <!-- Projects & Grants -->
+    <section class="section" id="projects">
+      <div class="section-header">
+        <h2 data-en="Projects & Grants" data-zh="科研项目">Projects & Grants</h2>
+      </div>
+      <ul class="timeline-list">
+        <li>
+          <span class="tl-date">2026–2028</span>
+          <div class="tl-body">
+            <h3 data-en="CAST Special Talent Cultivation Project for PhD Students" data-zh="中国科协青年科技人才培育工程博士生专项计划">CAST Special Talent Cultivation Project for PhD Students</h3>
+            <p data-en="Selected Participant · Cultivating Society: China Society of Image and Graphics (CSIG)" data-zh="入选人 · 培育学会：中国图象图形学学会（CSIG）">Selected Participant · Cultivating Society: China Society of Image and Graphics (CSIG)</p>
+          </div>
+        </li>
+        <li>
+          <span class="tl-date">2025–2026</span>
+          <div class="tl-body">
+            <h3 data-en="Distributed Image Compression Based on Perception–Distortion Co-Optimization" data-zh="基于感知–失真协同的分布式压缩算法研究">Distributed Image Compression Based on Perception–Distortion Co-Optimization</h3>
+            <p data-en="Principal Investigator · Graduate Student Free Exploration Project, WHUT Independent Innovation Research Fund" data-zh="项目主持 · 武汉理工大学自主创新研究基金研究生自由探索项目">Principal Investigator · Graduate Student Free Exploration Project, WHUT Independent Innovation Research Fund</p>
+          </div>
+        </li>
+        <li>
+          <span class="tl-date">2025</span>
+          <div class="tl-body">
+            <h3 data-en="Embodied Intelligence Algorithms Supporting Tactile–Visual Fusion for Complex Scenarios" data-zh="面向复杂场景的支持触觉–视觉融合的具身智能算法研究">Embodied Intelligence Algorithms Supporting Tactile–Visual Fusion for Complex Scenarios</h3>
+            <p data-en="Proposal Lead · Key Research and Development Program of Hubei Province" data-zh="申报书主笔 · 湖北省重点研发计划专项">Proposal Lead · Key Research and Development Program of Hubei Province</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Education & Honors -->
+    <section class="section" id="education">
+      <div class="two-col">
+        <div>
+          <div class="section-header">
+            <h2 data-en="Education" data-zh="教育经历">Education</h2>
+          </div>
+          <ul class="timeline-list compact">
+            <li>
+              <span class="tl-date">2024–Present</span>
+              <div class="tl-body">
+                <h3 data-en="Ph.D. Student (Direct-entry), Computer Science and Technology" data-zh="计算机科学与技术专业直博生">Ph.D. Student (Direct-entry), Computer Science and Technology</h3>
+                <p data-en="School of Artificial Intelligence, Wuhan University of Technology" data-zh="武汉理工大学 人工智能学院">School of Artificial Intelligence, Wuhan University of Technology</p>
+                <p class="tl-sub"><span data-en="Advisor: " data-zh="导师：">Advisor: </span><a href="https://junwzhou.github.io/" target="_blank" rel="noreferrer" data-en="Prof. Junwei Zhou" data-zh="周俊伟教授">Prof. Junwei Zhou</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="tl-date">2020–2024</span>
+              <div class="tl-body">
+                <h3 data-en="B.S., Information and Computing Science" data-zh="信息与计算科学 学士">B.S., Information and Computing Science</h3>
+                <p data-en="Wuhan University of Technology" data-zh="武汉理工大学">Wuhan University of Technology</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div id="honors">
+          <div class="section-header">
+            <h2 data-en="Honors & Awards" data-zh="荣誉奖励">Honors & Awards</h2>
+          </div>
+          <ul class="timeline-list compact">
+            <li>
+              <span class="tl-date">2026</span>
+              <div class="tl-body">
+                <h3 data-en="First-Class Academic Scholarship for Ph.D. Students" data-zh="博士研究生一等学业奖学金">First-Class Academic Scholarship for Ph.D. Students</h3>
+                <p data-en="Wuhan University of Technology" data-zh="武汉理工大学">Wuhan University of Technology</p>
+              </div>
+            </li>
+            <li>
+              <span class="tl-date">2025</span>
+              <div class="tl-body">
+                <h3 data-en="Second-Class Academic Scholarship for Ph.D. Students" data-zh="博士研究生二等学业奖学金">Second-Class Academic Scholarship for Ph.D. Students</h3>
+                <p data-en="Wuhan University of Technology" data-zh="武汉理工大学">Wuhan University of Technology</p>
+              </div>
+            </li>
+            <li>
+              <span class="tl-date">2024</span>
+              <div class="tl-body">
+                <h3 data-en="First-Class Academic Scholarship for Ph.D. Students" data-zh="博士研究生一等学业奖学金">First-Class Academic Scholarship for Ph.D. Students</h3>
+                <p data-en="Wuhan University of Technology" data-zh="武汉理工大学">Wuhan University of Technology</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Guojun Xu · <span data-en="Wuhan University of Technology" data-zh="武汉理工大学">Wuhan University of Technology</span></span>
+      <span data-en="Last updated: December 2026" data-zh="最后更新：2026 年 12 月">Last updated: December 2026</span>
+    </div>
+  </footer>
+
   <script src="assets/site.js"></script>
 </body>
 </html>
